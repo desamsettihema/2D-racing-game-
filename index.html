@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Highway Bike Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏍️ Highway Bike Racing</h1>
+
+    <div class="score-board">
+        <div>Score: <span id="score">0</span></div>
+        <div>Coins: <span id="coins">0</span></div>
+        <div>Speed: <span id="speed">1</span></div>
+    </div>
+
+    <div class="game-area">
+
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+        <div id="gameOver" class="game-over">
+            <h2>GAME OVER!</h2>
+            <p>Your Score: <span id="finalScore">0</span></p>
+            <button onclick="restartGame()">Restart Game</button>
+        </div>
+
+        <div id="startScreen" class="start-screen">
+            <h2>Ready to Race?</h2>
+            <button onclick="startGame()">START GAME</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button onclick="moveLeft()">⬅ LEFT</button>
+        <button onclick="accelerate()">ACCELERATE</button>
+        <button onclick="brake()">BRAKE</button>
+        <button onclick="moveRight()">RIGHT ➡</button>
+    </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
